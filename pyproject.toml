@@ -1,0 +1,19 @@
+[project]
+name = "reddit-deep-dive-agent"
+version = "0.1.0"
+description = "Reddit deep-dive research agent, deployed on Mistral Cloud as a managed deployment"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.mistralai.agents]
+entrypoint = "main:agent"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
