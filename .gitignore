@@ -1,7 +1,8 @@
 .env
-.venv/
-__pycache__/
-*.py[oc]
-.pytest_cache/
+.gradle/
 build/
-dist/
+app/build/
+.idea/
+*.iml
+local.properties
+.DS_Store

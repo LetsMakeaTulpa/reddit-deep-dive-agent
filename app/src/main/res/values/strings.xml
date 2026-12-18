@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Reddit Deep Dive</string>
+    <string name="tab_research">Research</string>
+    <string name="tab_topics_subs">Topics &amp; Subs</string>
+    <string name="tab_reports">Reports</string>
+    <string name="topics_subs_title">Topics &amp; Subreddits</string>
+    <string name="reports_title">Saved Reports</string>
+    <string name="input_placeholder">Topic, keywords, or Reddit link...</string>
+    <string name="sources_pane_title">Excavated Sources</string>
+    <string name="action_new_deep_dive">New Deep Dive</string>
+    <string name="action_share_findings">Share Findings</string>
+    <string name="saved_sessions_header">RESEARCH SESSIONS</string>
+    <string name="empty_sessions_message">Your saved deep-dive sessions will appear here.</string>
+    <string name="cd_open_sessions">Open research sessions</string>
+    <string name="cd_view_sources">View excavated Reddit sources</string>
+    <string name="cd_share_report">Share findings as Markdown</string>
+    <string name="cd_new_research">Start new research session</string>
+    <string name="cd_send_query">Start Reddit deep dive</string>
+    <string name="cd_stop_research">Stop active research</string>
+    <string name="cd_delete_session">Delete research session</string>
+</resources>

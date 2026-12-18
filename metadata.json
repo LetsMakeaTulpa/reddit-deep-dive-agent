@@ -1,0 +1,8 @@
+{
+  "name": "Reddit Deep Dive",
+  "description": "An AI-powered Reddit deep-dive research agent that discovers relevant subreddits, analyzes top and recent threads with comments, and synthesizes structured findings with permalinks and follow-up insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
